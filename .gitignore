@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Random Forest model files — too large for GitHub (350/315/210MB). Regenerate by running modelling.ipynb
+data/data_fpml/ML models/randfor_*.pkl
+
+# FPL historical data — public dataset, not scraped by this project.
+# Download from: https://github.com/vaastav/Fantasy-Premier-League
+data/FPL_Data/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
